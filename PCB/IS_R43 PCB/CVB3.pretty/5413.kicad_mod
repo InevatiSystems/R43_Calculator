@@ -1,0 +1,158 @@
+(footprint "5413"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -3.81 2.159 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ba427f53-9a19-4bf0-bf6c-661ceead2b5d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "5413"
+		(at 2.413 2.032 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "41996f73-6ec4-49a1-bbc9-f6dc18bd4f70")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "08d0c65d-3d73-43ba-95a7-6d366a30766d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "abfcc76f-ca1f-44a2-a374-91013d035029")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -5.715 -0.635)
+		(end -5.715 1.27)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "eb7b0064-9992-43d1-8d33-01c989c48eb8")
+	)
+	(fp_line
+		(start 5.715 -0.635)
+		(end 5.715 1.27)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "04472530-5e74-4cc2-aedf-ca7c90833226")
+	)
+	(fp_line
+		(start 5.715 1.27)
+		(end -5.715 1.27)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "94b5cf79-45df-43d5-a260-79b1a2ad1256")
+	)
+	(fp_circle
+		(center 6.223 0.254)
+		(end 6.35 0.127)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "8e7f2de6-5db1-43a4-bef4-2d6436562d45")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0.889 3.429 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "48bf0ef6-f278-4ab5-9c7e-6e29124b3ad6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at 5.08 0)
+		(size 0.8 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "88eac543-57d5-4191-9cb4-ff9506150c1f")
+	)
+	(pad "2" smd roundrect
+		(at 2.54 0)
+		(size 0.8 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "3bce20b2-c25d-411e-9436-d96eb9dec3d5")
+	)
+	(pad "3" smd roundrect
+		(at 0 0)
+		(size 0.8 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "0fec0cdc-5419-4fb3-b266-83a0cb1c5537")
+	)
+	(pad "4" smd roundrect
+		(at -2.54 0)
+		(size 0.8 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "480eb395-0e3a-4db0-87e1-b582671a9e01")
+	)
+	(pad "5" smd roundrect
+		(at -5.08 0)
+		(size 0.8 1.75)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.15)
+		(uuid "abd02770-04ac-4e0d-9a84-25f821560dcb")
+	)
+	(embedded_fonts no)
+	(model "C:/Users/Laptop/Documents/Calculator_VB3/Imports/Adafruit 5413/5413.step"
+		(offset
+			(xyz 0 4.9 0.4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -180 -0 -0)
+		)
+	)
+)
