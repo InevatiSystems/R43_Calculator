@@ -4,6 +4,8 @@ This repository contains the 3D models and PCB design files for the Inevati Syst
 
 I may have missed some files while putting this repository together. If there is anything you have seen in my videos that is not included here, feel free to open an issue requesting it, and I will be happy to upload it.
 
+The PCB archive files should be opened in KiCAD. STEP files can be opened with any CAD software.
+
 Anyone is welcome to download, modify, manufacture, or order parts using these files for personal or commercial purposes.
 
 ## License
