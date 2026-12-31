@@ -8,6 +8,10 @@ The PCB archive files should be opened in KiCAD. STEP files can be opened with a
 
 Anyone is welcome to download, modify, manufacture, or order parts using these files for personal or commercial purposes.
 
+## Acknowledgments
+
+Special thanks to [JLCPCB](https://jlcpcb.com/) for supporting the development of the R43 calculator project and helping make PCB prototyping and manufacturing possible.
+
 ## License
 
 Copyright © 2026 Inevati Systems.
